@@ -1,149 +1,149 @@
 {
   "ADA-USDT": {
-    "updated_at": "2026-12-06 15:46:49",
+    "updated_at": "2026-12-06 16:31:46",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 100
+    "bars_last_written": 145
   },
   "ATOM-USDT": {
-    "updated_at": "2026-12-06 15:46:50",
+    "updated_at": "2026-12-06 16:31:47",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 103
+    "bars_last_written": 148
   },
   "AVAX-USDT": {
-    "updated_at": "2026-12-06 15:46:50",
+    "updated_at": "2026-12-06 16:31:48",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 100
+    "bars_last_written": 145
   },
   "BNB-USDT": {
-    "updated_at": "2026-12-06 15:46:51",
+    "updated_at": "2026-12-06 16:31:48",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "BTC-USDT": {
-    "updated_at": "2026-12-06 15:46:51",
+    "updated_at": "2026-12-06 16:31:49",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "DOGE-USDT": {
-    "updated_at": "2026-12-06 15:46:52",
+    "updated_at": "2026-12-06 16:31:49",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "DOT-USDT": {
-    "updated_at": "2026-12-06 15:46:52",
+    "updated_at": "2026-12-06 16:31:50",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 103
+    "bars_last_written": 148
   },
   "ETH-USDT": {
-    "updated_at": "2026-12-06 15:46:53",
+    "updated_at": "2026-12-06 16:31:51",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "FIL-USDT": {
-    "updated_at": "2026-12-06 15:46:53",
+    "updated_at": "2026-12-06 16:31:51",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 96
+    "bars_last_written": 141
   },
   "INJ-USDT": {
-    "updated_at": "2026-12-06 15:46:54",
+    "updated_at": "2026-12-06 16:31:52",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "LINK-USDT": {
-    "updated_at": "2026-12-06 15:46:55",
+    "updated_at": "2026-12-06 16:31:52",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "LTC-USDT": {
-    "updated_at": "2026-12-06 15:46:55",
+    "updated_at": "2026-12-06 16:31:53",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 103
+    "bars_last_written": 148
   },
   "NEAR-USDT": {
-    "updated_at": "2026-12-06 15:46:56",
+    "updated_at": "2026-12-06 16:31:53",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "OP-USDT": {
-    "updated_at": "2026-12-06 15:46:56",
+    "updated_at": "2026-12-06 16:31:54",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 89
+    "bars_last_written": 133
   },
   "POL-USDT": {
-    "updated_at": "2026-12-06 15:46:57",
+    "updated_at": "2026-12-06 16:31:55",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 100
+    "bars_last_written": 145
   },
   "SEI-USDT": {
-    "updated_at": "2026-12-06 15:46:57",
+    "updated_at": "2026-12-06 16:31:55",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "SOL-USDT": {
-    "updated_at": "2026-12-06 15:46:58",
+    "updated_at": "2026-12-06 16:31:56",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "SUI-USDT": {
-    "updated_at": "2026-12-06 15:46:58",
+    "updated_at": "2026-12-06 16:31:56",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   },
   "TIA-USDT": {
-    "updated_at": "2026-12-06 15:46:59",
+    "updated_at": "2026-12-06 16:31:57",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 96
+    "bars_last_written": 141
   },
   "XAUT-USDT": {
-    "updated_at": "2026-12-06 15:46:59",
+    "updated_at": "2026-12-06 16:31:58",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 95
+    "bars_last_written": 140
   },
   "XRP-USDT": {
-    "updated_at": "2026-12-06 15:47:00",
+    "updated_at": "2026-12-06 16:31:58",
     "days": [
       "2026-12-06"
     ],
-    "bars_last_written": 104
+    "bars_last_written": 149
   }
 }
