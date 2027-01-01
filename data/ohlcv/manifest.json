@@ -1,169 +1,149 @@
 {
   "ADA-USDT": {
-    "updated_at": "2027-01-02 00:13:29",
+    "updated_at": "2027-01-02 02:02:54",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 212
+    "bars_last_written": 58
   },
   "ATOM-USDT": {
-    "updated_at": "2027-01-02 00:13:30",
+    "updated_at": "2027-01-02 02:02:54",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 208
+    "bars_last_written": 55
   },
   "AVAX-USDT": {
-    "updated_at": "2027-01-02 00:13:30",
+    "updated_at": "2027-01-02 02:02:54",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 195
+    "bars_last_written": 57
   },
   "BNB-USDT": {
-    "updated_at": "2027-01-02 00:13:31",
+    "updated_at": "2027-01-02 02:02:54",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 213
+    "bars_last_written": 58
   },
   "BTC-USDT": {
-    "updated_at": "2027-01-02 00:13:31",
+    "updated_at": "2027-01-02 02:02:55",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 213
+    "bars_last_written": 58
   },
   "DOGE-USDT": {
-    "updated_at": "2027-01-02 00:13:32",
+    "updated_at": "2027-01-02 02:02:55",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 213
+    "bars_last_written": 58
   },
   "DOT-USDT": {
-    "updated_at": "2027-01-02 00:13:33",
+    "updated_at": "2027-01-02 02:02:55",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 202
+    "bars_last_written": 58
   },
   "ETH-USDT": {
-    "updated_at": "2027-01-02 00:13:33",
+    "updated_at": "2027-01-02 02:02:55",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 213
+    "bars_last_written": 58
   },
   "FIL-USDT": {
-    "updated_at": "2027-01-02 00:13:34",
+    "updated_at": "2027-01-02 02:02:55",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 195
+    "bars_last_written": 50
   },
   "INJ-USDT": {
-    "updated_at": "2027-01-02 00:13:35",
+    "updated_at": "2027-01-02 02:02:56",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 194
+    "bars_last_written": 49
   },
   "LINK-USDT": {
-    "updated_at": "2027-01-02 00:13:35",
+    "updated_at": "2027-01-02 02:02:56",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 213
+    "bars_last_written": 58
   },
   "LTC-USDT": {
-    "updated_at": "2027-01-02 00:13:36",
+    "updated_at": "2027-01-02 02:02:56",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 196
+    "bars_last_written": 53
   },
   "NEAR-USDT": {
-    "updated_at": "2027-01-02 00:13:37",
+    "updated_at": "2027-01-02 02:02:56",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 213
+    "bars_last_written": 58
   },
   "OP-USDT": {
-    "updated_at": "2027-01-01 23:40:58",
+    "updated_at": "2027-01-02 02:02:56",
     "days": [
-      "2027-01-01"
+      "2027-01-02"
     ],
-    "bars_last_written": 161
+    "bars_last_written": 45
   },
   "POL-USDT": {
-    "updated_at": "2027-01-02 00:13:38",
+    "updated_at": "2027-01-02 02:02:57",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 206
+    "bars_last_written": 58
   },
   "SEI-USDT": {
-    "updated_at": "2027-01-02 00:13:39",
+    "updated_at": "2027-01-02 02:02:57",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 213
+    "bars_last_written": 52
   },
   "SOL-USDT": {
-    "updated_at": "2027-01-02 00:13:39",
+    "updated_at": "2027-01-02 02:02:57",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 204
+    "bars_last_written": 58
   },
   "SUI-USDT": {
-    "updated_at": "2027-01-02 00:13:40",
+    "updated_at": "2027-01-02 02:02:57",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 213
+    "bars_last_written": 58
   },
   "TIA-USDT": {
-    "updated_at": "2027-01-02 00:13:41",
+    "updated_at": "2027-01-02 02:02:57",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 209
+    "bars_last_written": 57
   },
   "XAUT-USDT": {
-    "updated_at": "2027-01-02 00:13:41",
+    "updated_at": "2027-01-02 02:02:57",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 187
+    "bars_last_written": 46
   },
   "XRP-USDT": {
-    "updated_at": "2027-01-02 00:13:42",
+    "updated_at": "2027-01-02 02:02:58",
     "days": [
-      "2027-01-01",
       "2027-01-02"
     ],
-    "bars_last_written": 213
+    "bars_last_written": 58
   }
 }
